@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Secret Diary</string>
+    <string name="writing_entry_format">%1$s\n%2$s</string>
+</resources>
